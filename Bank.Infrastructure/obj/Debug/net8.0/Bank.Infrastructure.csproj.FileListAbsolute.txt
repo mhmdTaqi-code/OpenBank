@@ -1,0 +1,38 @@
+/home/runner/workspace/src/Bank.Infrastructure/bin/Debug/net8.0/Bank.Infrastructure.deps.json
+/home/runner/workspace/src/Bank.Infrastructure/bin/Debug/net8.0/Bank.Infrastructure.runtimeconfig.json
+/home/runner/workspace/src/Bank.Infrastructure/bin/Debug/net8.0/Bank.Infrastructure.dll
+/home/runner/workspace/src/Bank.Infrastructure/bin/Debug/net8.0/Bank.Infrastructure.pdb
+/home/runner/workspace/src/Bank.Infrastructure/bin/Debug/net8.0/Bank.Application.dll
+/home/runner/workspace/src/Bank.Infrastructure/bin/Debug/net8.0/Bank.Domain.dll
+/home/runner/workspace/src/Bank.Infrastructure/bin/Debug/net8.0/Bank.Application.pdb
+/home/runner/workspace/src/Bank.Infrastructure/bin/Debug/net8.0/Bank.Domain.pdb
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/Bank.Infrastructure.csproj.AssemblyReference.cache
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/Bank.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/Bank.Infrastructure.AssemblyInfoInputs.cache
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/Bank.Infrastructure.AssemblyInfo.cs
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/Bank.Infrastructure.csproj.CoreCompileInputs.cache
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/Bank.Inf.EBD0854A.Up2Date
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/Bank.Infrastructure.dll
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/refint/Bank.Infrastructure.dll
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/Bank.Infrastructure.pdb
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/Bank.Infrastructure.genruntimeconfig.cache
+/home/runner/workspace/src/Bank.Infrastructure/obj/Debug/net8.0/ref/Bank.Infrastructure.dll
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\bin\Debug\net8.0\Bank.Infrastructure.deps.json
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\bin\Debug\net8.0\Bank.Infrastructure.runtimeconfig.json
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\bin\Debug\net8.0\Bank.Infrastructure.dll
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\bin\Debug\net8.0\Bank.Infrastructure.pdb
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\bin\Debug\net8.0\Bank.Application.dll
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\bin\Debug\net8.0\Bank.Domain.dll
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\bin\Debug\net8.0\Bank.Application.pdb
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\bin\Debug\net8.0\Bank.Domain.pdb
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\Bank.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\Bank.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\Bank.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\Bank.Infrastructure.AssemblyInfo.cs
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\Bank.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\Bank.Inf.EBD0854A.Up2Date
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\Bank.Infrastructure.dll
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\refint\Bank.Infrastructure.dll
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\Bank.Infrastructure.pdb
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\Bank.Infrastructure.genruntimeconfig.cache
+C:\Users\ALI PC\Downloads\src\src\Bank.Infrastructure\obj\Debug\net8.0\ref\Bank.Infrastructure.dll

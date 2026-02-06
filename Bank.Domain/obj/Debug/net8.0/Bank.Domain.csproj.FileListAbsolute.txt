@@ -1,0 +1,24 @@
+/home/runner/workspace/src/Bank.Domain/bin/Debug/net8.0/Bank.Domain.deps.json
+/home/runner/workspace/src/Bank.Domain/bin/Debug/net8.0/Bank.Domain.dll
+/home/runner/workspace/src/Bank.Domain/bin/Debug/net8.0/Bank.Domain.pdb
+/home/runner/workspace/src/Bank.Domain/obj/Debug/net8.0/Bank.Domain.csproj.AssemblyReference.cache
+/home/runner/workspace/src/Bank.Domain/obj/Debug/net8.0/Bank.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/runner/workspace/src/Bank.Domain/obj/Debug/net8.0/Bank.Domain.AssemblyInfoInputs.cache
+/home/runner/workspace/src/Bank.Domain/obj/Debug/net8.0/Bank.Domain.AssemblyInfo.cs
+/home/runner/workspace/src/Bank.Domain/obj/Debug/net8.0/Bank.Domain.csproj.CoreCompileInputs.cache
+/home/runner/workspace/src/Bank.Domain/obj/Debug/net8.0/Bank.Domain.dll
+/home/runner/workspace/src/Bank.Domain/obj/Debug/net8.0/refint/Bank.Domain.dll
+/home/runner/workspace/src/Bank.Domain/obj/Debug/net8.0/Bank.Domain.pdb
+/home/runner/workspace/src/Bank.Domain/obj/Debug/net8.0/ref/Bank.Domain.dll
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\bin\Debug\net8.0\Bank.Domain.deps.json
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\bin\Debug\net8.0\Bank.Domain.dll
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\bin\Debug\net8.0\Bank.Domain.pdb
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\obj\Debug\net8.0\Bank.Domain.csproj.AssemblyReference.cache
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\obj\Debug\net8.0\Bank.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\obj\Debug\net8.0\Bank.Domain.AssemblyInfoInputs.cache
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\obj\Debug\net8.0\Bank.Domain.AssemblyInfo.cs
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\obj\Debug\net8.0\Bank.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\obj\Debug\net8.0\Bank.Domain.dll
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\obj\Debug\net8.0\refint\Bank.Domain.dll
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\obj\Debug\net8.0\Bank.Domain.pdb
+C:\Users\ALI PC\Downloads\src\src\Bank.Domain\obj\Debug\net8.0\ref\Bank.Domain.dll
